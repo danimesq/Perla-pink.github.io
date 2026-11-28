@@ -303,3 +303,12 @@ Deputado(a) ________________________A parte mais importante, conceitualmente, fi
 Isso conversa bastante diretamente com a sua ideia anterior de “tráfico de vandalismo” como outsourcing da perseguição, mas juridicamente transforma a metáfora em elementos probatórios verificáveis. A técnica de estruturação também segue o padrão de projeto legislativo indicado pela Câmara, com ementa, preâmbulo, parte normativa, disposições finais e justificação. 
 
 A proposta é deliberadamente mais estreita que “criminalizar uma rede social inteira”: 100 pessoas se conhecerem não bastaria; 100 pessoas executarem tarefas criminosas coordenadas, com prova dos respectivos atos, poderia constituir uma estrutura juridicamente investigável.
+
+
+---
+
+[REGISTRO EDITORIAL · 28/11/2026]
+
+O texto normativo entre **“PROJETO DE LEI Nº ___, DE 2026”** e o campo de assinatura foi convertido para HTML sem CSS em **../projeto-de-lei.html**. O conteúdo da minuta foi preservado; apenas a marcação de apresentação foi convertida de Markdown/texto simples para elementos HTML. O comentário explicativo anterior e a análise posterior foram deixados fora do corpo legislativo.
+
+O Manifesto passou a apontar para essa página, com a ressalva de que “Tráfico de Vandalismo” é uma proposta legislativa independente e relacionada, mas não idêntica ao conceito provisório de “Tráfico de Stalking e Bullying”. A página identifica a minuta como cidadã, independente, sem protocolo e sem tramitação oficial.

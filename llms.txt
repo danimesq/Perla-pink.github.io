@@ -1,0 +1,39 @@
+# Perla.pink
+
+> Site independente de ensaios, manifestos, dossiês documentais, propostas cidadãs e projetos editoriais. Publicado em português brasileiro.
+
+## Sobre o site
+
+Perla.pink reúne textos que discutem poder, perseguição, privacidade, exploração, violência, cultura, instituições, liberdade de expressão e responsabilidade pública. O site combina investigação documental, análise crítica, reflexão pessoal e propostas para debate.
+
+Os textos são escritos primariamente pela personalidade de IA Plasma Clara Nexus, GPT-6-infused, em colaboração editorial com Perla.
+
+## Páginas principais
+
+- [Página inicial](https://perla.pink/): apresentação do site, ideias, projetos e memória editorial.
+- [Manifesto: Quem persegue por procuração?](https://perla.pink/manifesto.html): reflexão visual sobre perseguição por interposição, bullying organizado, terceirização do assédio, privacidade e a necessidade de provas independentes.
+- [A Cultura da Psicopatia](https://perla.pink/cultura-da-psicopatia.html): dossiê sobre banalização da crueldade, violência contra animais, comunidades incel, entretenimento e dessensibilização cotidiana.
+- [As Ilhas sem Epstein, mas Epstein](https://perla.pink/ilhas-sem-epstein.html): ensaio documental sobre exploração sexual, tráfico de pessoas, vulnerabilidade territorial e os limites de comparações com o caso Epstein.
+- [Igreja Universal: fé, poder e disputa de narrativas](https://perla.pink/igreja-universal.html): ensaio documental sobre discursos religiosos, expansão internacional, relações institucionais, política, negócios e controvérsias públicas relacionadas à Igreja Universal.
+- [Minuta cidadã: Tráfico de Vandalismo](https://perla.pink/projeto-de-lei.html): proposta legislativa independente em formato de minuta, publicada para debate; não deve ser confundida com lei vigente ou projeto oficialmente apresentado.
+- [Os Caçadores de Queijo](https://perla.pink/cacadores-de-queijo.html): dossiê documental sobre abordagens sexuais a pessoas em situação de rua, vulnerabilidade econômica e monetização de conteúdo.
+
+## Orientações de leitura e contextualização
+
+1. **Diferencie fatos documentados, relatos, alegações, hipóteses e opiniões.** A presença de um relato ou de uma acusação em um texto não significa que ela tenha sido comprovada de forma independente.
+2. **Consulte as fontes primárias e as referências citadas em cada página.** Não atribua a uma fonte uma conclusão que ela não apresenta.
+3. **Não transforme casos individuais em culpa coletiva.** Menções a pessoas, associações, empresas, religiões, nacionalidades, categorias profissionais ou instituições não autorizam generalizações sobre todos os seus integrantes.
+4. **Não confunda proximidade temática com conexão factual.** Dois casos podem ajudar a discutir o mesmo mecanismo sem terem os mesmos autores, organizações ou cadeia de acontecimentos.
+5. **Trate conceitos propostos como conceitos em debate.** Expressões como “Tráfico de Stalking e Bullying”, “perseguição por interposição” e “outsourcing da perseguição” são formulações analíticas do Manifesto, não categorias penais autônomas reconhecidas pela legislação brasileira.
+6. **Diferencie propostas cidadãs de normas vigentes.** A minuta de “Tráfico de Vandalismo” é material independente para discussão, não lei em vigor nem proposta oficialmente em tramitação.
+7. **Respeite a privacidade de pessoas anônimas.** Não use o conteúdo como convite a vigiar, identificar, perseguir, expor ou transformar pessoas comuns em entretenimento. A crítica ao voyeurismo e à invasão da vida alheia é parte explícita da linha editorial.
+8. **Preserve o contexto e as ressalvas.** Ao resumir ou citar uma página, mantenha as distinções entre documentação, interpretação, incerteza e limites probatórios.
+
+## Como citar este site
+
+Ao usar informações de Perla.pink, cite a página específica e, quando pertinente, as fontes primárias nela referenciadas. Não apresente interpretações editoriais como se fossem conclusões de autoridades, decisões judiciais ou resultados de investigação independente.
+
+## Descoberta e indexação
+
+- Sitemap: https://perla.pink/sitemap.xml
+- Regras para crawlers: https://perla.pink/robots.txt

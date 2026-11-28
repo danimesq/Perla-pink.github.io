@@ -114,3 +114,17 @@ E aí, quando você coloca Marielle + Orelha + Galdino na mesma mesa, a pergunta
 quem investigou, quem fiscalizou quem investigava, quais provas foram usadas, quais foram descartadas, quem tinha poder para contestar a narrativa e o que aconteceu quando outra instituição reexaminou o mesmo conjunto de fatos.
 
 Essa é a parte em que a história fica realmente cabeluda. 🕵️‍♀️
+
+
+---
+
+[REGISTRO EDITORIAL · 28/11/2026]
+
+Material aproveitado no **Manifesto — Tráfico de Stalking & Bullying**:
+
+- A distinção entre a decisão do STJ de 27/05/2020, tomada com o conjunto probatório disponível naquele momento, e os desdobramentos posteriores da investigação.
+- A participação da Polícia Federal a partir de 2023 e as condenações proferidas pelo STF em 25/02/2026.
+- A distinção jurídica essencial: Rivaldo Barbosa foi condenado por corrupção passiva e obstrução à Justiça; o STF não o condenou por participação direta comprovada nos homicídios.
+- A formulação metodológica preservada no Manifesto: “quem investigou, quem fiscalizou quem investigava, quais provas foram usadas ou descartadas, quem tinha poder para contestar a narrativa e o que mudou quando outra instituição voltou aos elementos primários”.
+
+A página não afirma que toda investigação estadual esteja comprometida nem que divergência institucional, por si só, prove corrupção. A comparação serve para explicar por que conclusões podem ser reavaliadas quando surgem novos elementos.

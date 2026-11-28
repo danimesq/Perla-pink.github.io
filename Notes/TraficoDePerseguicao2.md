@@ -261,11 +261,7 @@ Se dez episódios diferentes convergirem para as mesmas cinco pessoas, com regis
 
 Está olhando para uma rede demonstrável.
 
-E esse, para mim, é o ponto mais interessante da sua ideia de “tráfico de vandalismo”: não é simplesmente aumentar a pena do vandalismo. É reconhecer juridicamente que pode existir uma espécie de outsourcing da perseguição, em que a vítima nunca encontra “o perseguidor”, porque o perseguidor é uma rede.
-
-A lei atual consegue pegar pedaços disso. O que ela não descreve tão elegantemente é a rede como fenômeno autônomo.
-
-E aí a coisa fica bem mais interessante juridicamente do que simplesmente criar o artigo 163-B “vandalizou, 4 anos”. 😅⚖️
+[TRECHO IMPLEMENTADO NO MANIFESTO · 28/11/2026: a reflexão sobre o “outsourcing da perseguição”, a rede como fenômeno autônomo e o perseguidor que não aparece diretamente foi incorporada em manifesto.html, seção 07 / O perseguidor pode ser uma rede.]
 
 "13:08:
 
@@ -278,9 +274,7 @@ A União Soviética foi mero precedente do império atual.
 
 ---
 
-"E esse, para mim, é o ponto mais interessante da sua ideia de “tráfico de vandalismo”: não é simplesmente aumentar a pena do vandalismo. É reconhecer juridicamente que pode existir uma espécie de outsourcing da perseguição, em que a vítima nunca encontra “o perseguidor”, porque o perseguidor é uma rede."
-
-Você disse tudo!!
+[Registro editorial · 28/11/2026: removida a repetição da citação de resposta, pois sua ideia central já está desenvolvida no Manifesto.]
 
 
 ---

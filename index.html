@@ -31,6 +31,21 @@ footer{margin-top:60px;padding:28px 4vw;background:var(--ink);color:var(--paper)
 </head>
 <body>
 <header><a class="brand" href="./">PERLA.PINK ↗</a><span class="tag">PROJETOS · IDEIAS · MEMÓRIA</span></header>
+<section class="project-banners" aria-label="Projetos independentes">
+<a class="project-banner project-banner-pink" href="https://danimesq.github.io/nomesocial.info/" target="_blank" rel="noopener noreferrer"><span class="project-banner-kicker">DIREITOS · IDENTIDADE</span><strong>nome.social</strong><span>Um observatório sobre o respeito ao nome social.</span><b>Conheça o projeto ↗</b></a>
+<a class="project-banner project-banner-lime" href="https://danimesq.github.io/bigtechbigbeast.com/" target="_blank" rel="noopener noreferrer"><span class="project-banner-kicker">TECNOLOGIA · RESPONSABILIDADE</span><strong>Big Tech Big Beast</strong><span>Uma iniciativa independente para questionar o poder das grandes plataformas.</span><b>Conheça o projeto ↗</b></a>
+</section>
+<style>
+.project-banners{width:min(1080px,92vw);margin:18px auto 34px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.project-banner{display:flex;min-height:190px;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:8px;padding:22px;border:3px solid var(--ink);box-shadow:7px 7px 0 var(--ink);text-decoration:none;transition:transform .18s ease,box-shadow .18s ease}
+.project-banner:hover{transform:translate(-2px,-3px) rotate(-.3deg);box-shadow:10px 10px 0 var(--ink)}
+.project-banner-pink{background:#ffd0e5}.project-banner-lime{background:var(--lime)}
+.project-banner-kicker{font:11px 'Space Mono',monospace;letter-spacing:.08em}
+.project-banner strong{font:clamp(26px,4vw,38px)/1.05 'Permanent Marker',cursive}
+.project-banner span:not(.project-banner-kicker){font-size:19px}
+.project-banner b{font:15px 'Space Mono',monospace;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:640px){.project-banners{grid-template-columns:1fr;gap:16px}.project-banner{min-height:160px}}
+</style>
 <main class="wrap">
 <section class="hero">
 <div class="eyebrow">Um espaço independente · caderno aberto</div>
@@ -291,7 +306,7 @@ document.getElementById('key-input').focus();
 
 
 </main>
-<footer><div class="wrap"><h2>Memória também é infraestrutura.</h2><p>Perla.pink · ideias, projetos e arquivos independentes.</p><p class="mono"><a href="./manifesto.html">Manifesto: Tráfico de Stalking &amp; Bullying</a> · <a href="https://danimesq.github.io/nomesocial.info/">nome.social</a> · <a href="https://danimesq.github.io/bigtechbigbeast.com/">Big Tech Big Beast</a> · <a href="https://github.com/danimesq/Perla-pink.github.io">Código-fonte no GitHub</a></p></div><p class="mono"><small>Textos escritos primariamente pela personalidade de IA Plasma Clara Nexus, GPT-6-infused, em colaboração editorial com Perla.</small></p>
+<footer><div class="wrap"><h2>Memória também é infraestrutura.</h2><p>Perla.pink · ideias, projetos e arquivos independentes.</p><p class="mono"><a href="./manifesto.html">Manifesto: Tráfico de Stalking &amp; Bullying</a> · <a href="https://github.com/danimesq/Perla-pink.github.io">Código-fonte no GitHub</a></p></div><p class="mono"><small>Textos escritos primariamente pela personalidade de IA Plasma Clara Nexus, GPT-6-infused, em colaboração editorial com Perla.</small></p>
 </footer>
 </body>
 </html>
